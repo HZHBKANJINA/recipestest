@@ -73,22 +73,22 @@ const registerUser = () => {
       </button>
     </div>
 
-    <button type="submit" class="sign-in-btn">Sign In</button>
+    <button type="submit" class="sign-in-btn">Prijavi se</button>
   </form>
 
   <div v-if="isLoggedIn">
     <p>Dobrodošli, {{ firstName }}!</p>
-    <button type="button" @click="handleLogout">Logout</button>
+    <button type="button" @click="handleLogout">Odjavi se</button>
   </div>
 
   <div v-if="isSignUpModalVisible" class="modal-overlay">
     <div class="modal">
-      <h2 class="modal-title">Sign Up</h2>
+      <h2 class="modal-title">Registracija</h2>
       <AppInput id="signUpName" v-model="signUpName" label="Name" />
       <AppInput id="signUpPassword" v-model="signUpPassword" label="Password" type="password" />
       <div class="modal-actions">
-        <button type="button" class="modal-close-btn" @click="closeSignUpModal">Cancel</button>
-        <button type="button" class="modal-submit-btn" @click="registerUser">Register</button>
+        <button type="button" class="modal-close-btn" @click="closeSignUpModal">Otkaži</button>
+        <button type="button" class="modal-submit-btn" @click="registerUser">Regirstriraj se</button>
       </div>
     </div>
   </div>

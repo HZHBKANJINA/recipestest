@@ -2,7 +2,7 @@
   <div id="dropdown-menu">
     <nav id="nav1">
       <div id="cool">
-        <a id="cool">Coolinarika</a>
+        <a id="cool">Recepti</a>
       </div>
       <div class="navbar-links">
 
